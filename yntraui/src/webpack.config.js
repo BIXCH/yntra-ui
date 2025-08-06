@@ -1,0 +1,3 @@
+resolve:{
+    extension:[".js",'.jsx']
+}
